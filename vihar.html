@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Viharfigyelő Dashboard</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      display: flex;
+      min-height: 100vh;
+      background: #e6ecf0;
+       animation: fadeInUp 1s ease-out;
+}
+    
+    .slide-menu {
+      width: 20%;
+      background: #2c3e50;
+      color: white;
+      padding: 20px 0;
+    }
+    .slide-menu h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .slide-menu ul {
+      list-style: none;
+    }
+    .slide-menu li {
+      padding: 15px 30px;
+      cursor: pointer;
+    }
+    .slide-menu li:hover {
+      background: white;
+      color: #2c3e50;
+    }
+
+    .container {
+      width: 80%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      background: white;
+      padding: 10px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .search input {
+      padding: 8px;
+      width: 200px;
+    }
+
+    .btn {
+      background: #e74c3c;
+      color: white;
+      padding: 5px 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: white;
+      color: #e74c3c;
+      border: 2px solid #e74c3c;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      flex: 1 1 200px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .content-section {
+      margin-top: 20px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .box-content {
+      background: white;
+      flex: 1;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      padding: 8px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      text-align: left;
+    }
+    footer{
+        background-color: #2c3e50;
+        border-bottom: 2px solid whitesmoke;
+        border-top: 2px solid whitesmoke;
+        border-radius: 10px;
+        display: flex;
+        justify-content: end;
+    }
+      @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+  body::selection{
+ background-color: aqua;
+ color: #777;
+  }
+  .nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+  }
+  .nav a{
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    background-color: #777;
+    padding: 12px 12px;
+  }
+  .nav a:hover{
+    background-color: red;
+    color: whitesmoke;
+  }
+  </style>
+</head>
+<body>
+  <div class="slide-menu">
+    <h1>Viharok</h1>
+    <ul>
+      <li>Áttekintés</li>
+      <li>Élő adatok</li>
+      <li>Riasztások</li>
+      <li>Radar</li>
+      <li>Archívum</li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <div class="header">
+      <div class="search">
+        <input type="text" placeholder="Település keresése...">
+      </div>
+      <div>
+        <button class="btn">Frissítés</button>
+      </div>
+    </div>
+    <div class="nav">
+      <a href="blog.html">Blog</a>
+      <a href="index.html">Önéletrajz</a>
+      <a href="landing-page.html">Főoldal</a>
+      <a href="message.html">Üzenetírás</a>
+      <a href="documents.html">Dokumentumok</a>
+    </div>
+
+    <div class="content">
+      <div class="cards">
+        <div class="card">
+          <h2>Szélerősség</h2>
+          <p><strong>78 km/h</strong> - erős viharos</p>
+        </div>
+        <div class="card">
+          <h2>Csapadék</h2>
+          <p><strong>34 mm</strong> - intenzív eső</p>
+        </div>
+        <div class="card">
+          <h2>Villámlás</h2>
+          <p><strong>124 villám</strong> észlelve ma</p>
+        </div>
+        <div class="card">
+          <h2>Riasztás szint</h2>
+          <p><strong>II. fokozat</strong> - narancs</p>
+        </div>
+      </div>
+
+      <div class="content-section">
+        <div class="box-content">
+          <h2>Legutóbbi viharok</h2>
+          <table>
+            <thead>
+              <tr><th>Helyszín</th><th>Dátum</th><th>Max szél</th><th>Részletek</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Budapest</td><td>2025.05.15</td><td>82 km/h</td><td><button class="btn">Nézet</button></td></tr>
+              <tr><td>Szeged</td><td>2025.05.14</td><td>74 km/h</td><td><button class="btn">Nézet</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="box-content">
+          <h2>Észlelt események</h2>
+          <table>
+            <thead>
+              <tr><th>Időpont</th><th>Típus</th><th>Erősség</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>10:23</td><td>Villámlás</td><td>Közepes</td></tr>
+              <tr><td>11:10</td><td>Széllökés</td><td>Erős</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ebéd-menü</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fefcea, #f1da36);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 40px;
+      background-color: #fff8e1;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        animation: fadeInUp 1s ease-out;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      color: #5a3e1b;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+    }
+
+    .menu-item {
+      width: 280px;
+      background-color: #fff3cd;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 16px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-item img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #f0ad4e;
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    .menu-item:hover img {
+      opacity: 0.5;
+    }í
+
+    .menu-item h2,
+    .menu-item p {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .menu-item:hover h2,
+    .menu-item:hover p {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .menu-item h2 {
+      margin: 16px 0 8px;
+      font-size: 20px;
+      color: #6c4218;
+    }
+
+    .menu-item p {
+      font-size: 0.95rem;
+      color: #333;
+      text-align:
+       justify;
+    }
+     
+        body::selection {
+        background-color: aqua;
+        color: #777;
+      }
+        @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.pagination {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pagination a {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 12px;
+    text-decoration: none;
+    background-color: #ddd;
+    color: #333;
+    border-radius: 4px;
+}
+
+.pagination a.active {
+    background-color: darkred;
+    color: white;
+    font-weight: bold;
+}
+
+.pagination a:hover {
+    background-color: #bbb;
+}
+h1:hover{
+  opacity: 0.3;
+  border-bottom: 2px solid yellow;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Reggeli Menü</h1>
+    <div class="menu">
+      <div class="menu-item">
+        <img src="img/gulyás-leves.jpg" alt="Gulyásleves" />
+        <h2>Gulyásleves</h2>
+        <p>Magyar klasszikus marhahússal, burgonyával és csipetkével – kiadós és ízletes.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/rántott-hús.jpg" alt="Rántott hús" />
+        <h2>Rántott Hús</h2>
+        <p>Panírozott sertésszelet ropogós bundában, petrezselymes burgonyával tálalva.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/spagetti.jpg" alt="Spagetti Bolognese" />
+        <h2>Spagetti Bolognese</h2>
+        <p>Húsos-paradicsomos szósz spagetti tésztán, reszelt parmezánnal megszórva.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/grill-pipi.jpg" alt="Grillcsirke" />
+        <h2>Grillcsirke</h2>
+        <p>Lassan sült, fűszeres grillcsirke friss salátával és rizzsel.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/rizottó.jpg" alt="Zöldséges Rizottó" />
+        <h2>Zöldséges Rizottó</h2>
+        <p>Krémes rizottó szezonális zöldségekkel és egy kevés parmezánnal a tetején.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/halrudacska.jpg" alt="Halrudacskák" />
+        <h2>Halrudacskák</h2>
+        <p>Ropogósra sült halrudacskák házi tartármártással és hasábburgonyával.</p>
+      </div>
+      <div class="pagination">
+      <a href="reggeli-menü.html"><</a>
+      <a href="reggeli-menü.html" class="active">1</a>
+      <a href="ebed-menu.html" >2</a>
+      <a href="esti-menu.html">3</a>
+      <a href="esti-menu.html">></a>
+    </div>
+    </div>
+  </div>
+</body>
+</html>

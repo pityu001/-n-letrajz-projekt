@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dokumdnts</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 20px;
+        animation: fadeInUp 1s ease-out;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    header img {
+      max-width: 150px;
+      border-radius: 50%;
+      opacity: 1;
+    }
+
+    header h1 {
+      margin: 10px 0 5px;
+    }
+
+    header p {
+      margin: 0;
+      color: #666;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 30px 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .gallery-item {
+      width: 400px;
+      text-align: center;
+    }
+
+    .gallery-item h2 {
+      background: #D9534F;
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding: 20px;
+      background-color: #D9534F;
+      color: #555;
+      font-size: 0.9rem;
+      border-top: 1px solid #ddd;
+    }
+    a:visited{
+      color: #555;
+    }
+    h2:hover{
+      background-color: #666;
+    }
+   body::selection{
+    background-color: aqua;
+    color: #777;
+   }
+   footer:hover{
+    background-color: #777;
+   }
+   header img:hover{
+    opacity: 0.5;
+    border: 1px solid yellow;
+   }
+   a:hover{
+    color: red;
+   }
+   .arrow a{
+    background-color: red;
+    position: relative;
+     left: 1250px;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 50%;
+   }
+       
+      @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header id="header">
+      <img src="img/dokument-logo.png" alt="dokuments-logo">
+      <h1>Dokumentumok</h1>
+      <p>Itt megtekintheti a dokumentumokat.</p>
+    </header>
+
+    <nav>
+      <a href="landing-page.html">Főoldal</a>
+      <a href="index.html">Önéletrajz</a>
+      <a href="documents.html">Dokumentumok</a>
+      <a href="message.html">Üzenetírás</a>
+    </nav>
+
+    <div class="gallery">
+      <div class="gallery-item">
+        <h2>Emelőkosaras jármű kezelői jogosítvány</h2>
+        <img src="img/emelőkaros-gépkezelői-jogosítvány.jpg" alt="Emelőkosaras jármű kezelői jogosítvány">
+      </div>
+      <div class="gallery-item">
+        <h2>C kategóriás jogosítvány </h2>
+        <img src="" alt="C kategóriás jogosítvány">
+      </div>
+      <div class="gallery-item">
+        <h2>Elsősegélynyújtó tanúsítvány</h2>
+        <img src="" alt="Elsősegélynyújtó tanúsítvány">
+      </div>
+      <div class="gallery-item">
+        <h2>Nemzeti Katasztrófavédelmi Intézet végzettségi igazolása (2006)</h2>
+        <img src="" alt="Nemzeti Katasztrófavédelmi Intézet végzettségi igazolása (2006)">
+      </div>
+      <div class="gallery-item">
+        <h2>Tréningek és képzések tanúsítvány</h2>
+        <img src="" alt="Tréningek és képzések tanúsítvány">
+      </div>
+      <div class="gallery-item">
+        <h2>Év Tűzoltója” oklevél (2020)</h2>
+        <img src="" alt="">
+      </div>
+      <div class="gallery-item">
+        <h2>Kiváló Szolgálati Érdemérem” – díj átvétele, kitüntetési okirat</h2>
+        <img src="" alt="Kiváló Szolgálati Érdemérem” – díj átvétele, kitüntetési okirat">
+      </div>
+      <div class="gallery-item">
+        <h2>. Ajánlólevelek (szkennelt aláírt verziók)</h2>
+        <img src="" alt="Ajánlólevelek (szkennelt aláírt verziók)">
+      </div>
+      <div class="gallery-item">
+        <h2>TV-szereplés vagy sajtómegjelenés igazolása</h2>
+        <img src="" alt="TV-szereplés vagy sajtómegjelenés igazolása">
+      </div>
+      <div class="gallery-item">
+        <h2> Fizikai alkalmassági vizsga igazolás</h2>
+        <img src="" alt="Fizikai alkalmassági vizsga igazolás">
+      </div>
+      <div class="gallery-item">
+        <h2> Tűzeseti jelentések kivonatai</h2>
+        <img src="" alt="Tűzeseti jelentések kivonatai">
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2025 - Minden jog fenntartva.
+    </footer>
+    <div class="arrow"><a href="#header" title="Vissza a tetejére">↑</a></div>
+  </div>
+</body>
+</html>

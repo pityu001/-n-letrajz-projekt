@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kovács Péter hivatásos tűzoltó önéletrajza">
+    <title> fikcionális Önéletrajz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            scroll-behavior: smooth;
+            
+        }
+        .cv-container {
+            background: white;
+            max-width: 800px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            border-radius: 10px;
+            animation: fadeInUp 1s ease-out;
+        }
+        .header {
+            text-align: center;
+        }
+        .header h1 {
+            margin: 10px 0;
+            color: #333;
+        }
+        .header p {
+            color: #777;
+        }
+        .section {
+            margin: 20px 0;
+        }
+        .section h2 {
+            background: #D9534F;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .section p, .section ul {
+            padding: 10px;
+        }
+        meter{
+            width: 80%;
+            height: 15px;
+            border-radius: 5px;
+            background: #ddd;
+        }
+        ul{
+            list-style: none;
+        }
+        .section h2:hover{
+            background-color: #777;
+        }
+        .nav a{
+            position: relative;
+            left: 210px;
+            text-decoration: none;
+            color: gray;
+            padding: 6px;
+        }
+        .nav a:hover{
+            color: #ff4500;
+        }
+        img:hover{
+            width: 200px;
+            border: 1px solid yellow;
+            opacity: 0.5;
+        }
+        body::selection{
+            background-color: aqua;
+            color: #777;
+        }
+        footer{
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #D9534F;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+        meter:hover{
+         background-color: blue;
+        }
+        a:visited{
+            color: firebrick;
+        }
+        table{
+            border-collapse: separate;
+            width: 100%;
+            border-spacing: 0;
+            font-family: sans-serif;
+            border: 2px solid #b71c1c;
+            box-shadow: 0 0 10px rgba(183, 29, 28, 0.3);
+        }
+        th, td{
+            border: 1px solid #ef9a9a;
+            padding: 12px;
+            text-align: left;
+            background-color: #fff;
+        }
+        th{
+            background-color: #d32f2f;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) td{
+            background-color: #ffeaea;
+        }
+        th:first-child{
+            border-top-left-radius: 10px;
+        }
+        th:last-child{
+            border-top-right-radius: 10px;
+        }
+        tr:last-child td:first-child {
+        border-bottom-left-radius: 10px;
+         }
+
+         tr:last-child td:last-child {
+        border-bottom-right-radius: 10px;
+         }
+         tfoot td {
+        color: white;
+        text-align: center;
+        font-weight: bold;
+        }   
+        tfoot a{
+            color: black;
+            text-decoration: none;
+        }
+        tfoot a:hover{
+            color: #777;
+        }
+        .section a{
+            color: #777;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .section a:hover{
+            color: red;
+        }
+        .footer-content{
+            font-size: large;
+            color: white;
+            text-transform: uppercase;
+            margin-top: 10px;
+        }
+        footer:hover{
+            background-color: #777;
+        }
+        img{
+            opacity: 1;
+        }
+        .arrow a{
+            background-color: red;
+            position: relative;
+            left: 600px;
+            color: white;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 50%;
+        }
+      span{
+        color: crimson;
+        font-style: italic;
+        font-weight: lighter;
+        font-variant: small-caps;
+        text-transform: lowercase;
+        text-shadow: 0.3px 0.3px 0.6px rgba(220, 20, 60, 0.2);
+        
+        
+        
+      }
+       h1:hover{
+        border-bottom: 1px solid darkorange;
+        font-weight: bolder;
+        opacity: 0.3;
+      }
+    
+        
+      @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+        font-family: 15px;
+    }
+    
+    .cv-container {
+        width: 95%;
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+    
+    .nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        left: 0;
+    }
+    
+    .nav a {
+        position: static;
+        margin: 5px 0;
+    }
+    
+    .arrow a {
+        left: 50%;
+        transform: translateX(-50%);
+        
+  
+    
+    }
+   
+}
+
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="header" id="header">
+            <img src="img/picture.jpg" alt="cv picture">
+            <h1>Kovács <span>Péter</span></h1>
+            <p>Hivatásos Tűzoltó | kovacs.peter@email.com | +36 30 456 7890</p>
+        </div>
+
+        <div class="nav">
+            <a href="index.html">Önéletrajz</a>
+            <a href="landing-page.html">Főoldal</a>
+            <a href="documents.html">Dokumentumok</a>
+            <a href="message.html">Üzenetírás</a>
+            
+        </div>
+
+        <div class="section">
+            <h2>Személyes adatok</h2>
+            <ul>
+                <li><strong>Születési dátum:</strong> 1985. március 12.</li>
+                <li><strong>Szülők:</strong> Kovács Béla | Nagy Mária</li>
+                <li><strong>Születési hely:</strong> Budapest, Magyarország</li>
+                <li><strong>Lakcím:</strong> Budapest, Rákóczi út</li>
+                <li><strong>Állampolgárság:</strong> Magyar</li>
+                <li><strong>Családi állapot:</strong> Házas, 2 gyermek</li>
+                <li><strong>Elérhető munkakezdés:</strong> 2025. június 1.</li>
+                <li><strong>Elvárt bruttó bérigény:</strong> 600 000 Ft / hó</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Nem</h2>
+            <ul>
+                <li>Férfi</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Összegzés</h2>
+            <p>Tapasztalt és elkötelezett hivatásos tűzoltó, aki több mint 15 éve szolgálja a közösséget. Kiváló problémamegoldó képességekkel rendelkezik, és hatékonyan tud cselekedni veszélyhelyzetekben.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Tapasztalatok</h2>
+            <ul>
+                <li><strong>Parancsnok - Budapest Tűzoltóság</strong> (2018 - 2024)
+                    <ul>                                                                        
+                        <li>Bevetések irányítása és szervezése.</li>            
+                        <li>Tűzoltó csapatok kiképzése és mentorálása.</li>
+                        <li>Baleseti és katasztrófavédelmi helyzetek kezelése.</li>
+                    </ul>
+                </li>
+                <li><strong>Tűzoltó - Debreceni Tűzoltóság</strong> (2010 - 2018)
+                    <ul>
+                        <li>Épülettüzek és baleseti mentések végrehajtása.</li>
+                        <li>Veszélyes anyagokkal kapcsolatos incidensek kezelése.</li>
+                        <li>Oktatások és lakossági tájékoztatások tartása.</li>
+                    </ul>
+                </li>
+                <li><strong>Újonc Tűzoltó - Győri Tűzoltóság</strong> (2006 - 2010)
+                    <ul>
+                        <li>Alapvető tűzoltási és mentési technikák elsajátítása.</li>
+                        <li>Csapatmunka és gyors reagálás fejlesztése.</li>
+                        <li>Folyamatos fizikai és szakmai tréningek.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Tagságok</h2>
+            <ul>
+                <li><strong>Magyar Tűzoltószövetség</strong> (2010 - Jelenleg)
+                    <ul>
+                        <li>Aktív részvétel szakmai rendezvényeken és továbbképzéseken.</li>
+                        <li>Közösségi programok és biztonságtudatossági kampányok szervezése.</li>
+                    </ul>
+                </li>
+                <li><strong>Nemzetközi Katasztrófavédelmi Szövetség</strong> (2015 - Jelenleg)
+                    <ul>
+                        <li>Rendszeres részvétel nemzetközi gyakorlatokon és tréningeken.</li>
+                        <li>Kapcsolatépítés külföldi tűzoltóságokkal és mentőegységekkel.</li>
+                    </ul>
+                </li>
+                <li><strong>Városi Önkéntes Mentőegyesület</strong> (2008 - 2014)
+                    <ul>
+                        <li>Önkéntes részvétel lakossági katasztrófaelhárítási műveletekben.</li>
+                        <li>Elsősegélynyújtás oktatása és gyakorlati bemutatók tartása.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+    <h2>Munkaköri leírás</h2>
+    <ul>
+        <li>Tűz- és baleseti helyszínekre történő gyors reagálás és mentés végrehajtása</li>
+        <li>Tűzoltási, műszaki mentési feladatok ellátása különböző körülmények között</li>
+        <li>Veszélyes anyagokkal kapcsolatos incidensek kezelése és hatástalanítása</li>
+        <li>Mentési eszközök és tűzoltó járművek karbantartása és működtetése</li>
+        <li>Lakosság tájékoztatása és oktatása tűzvédelmi kérdésekben</li>
+        <li>Bevetések dokumentálása és jelentések készítése a parancsnokság részére</li>
+        <li>Részvétel rendszeres gyakorlati és elméleti képzéseken</li>
+        <li>Kapcsolattartás más hatóságokkal (rendőrség, mentők, katasztrófavédelem)</li>
+    </ul>
+</div>
+
+
+
+        
+
+        <div class="section">
+            <h2>Ajánlólevél kivonatok</h2>
+            <ul>
+                <li>„Péter mindig elsőként érkezett a helyszínre, és utolsóként távozott – megbízhatósága kiemelkedő.” – Nagy Gábor, Parancsnok</li>
+                <li>„Bátor, gyors döntéshozó, aki mindig megoldást talál a legnehezebb helyzetekben is.” – Szabó László, Tűzoltóparancsnok</li>
+            </ul>
+        </div>
+
+
+        <div class="section">
+            <h2>Engedélyek és képesítések</h2>
+            <ul>
+                <li>Gépkezelői engedély (Emelőkosaras tűzoltóautó, szivattyúk)</li>
+                <li>C kategóriás jogosítvány</li>
+                <li>Elsősegélynyújtó képesítés</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Büntetett előélet</h2>
+            <ul>
+                <li><strong>Nincs</strong></li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Tűzestek</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dátum</th>
+                        <th>Helyszín</th>
+                        <th>Tűz Típusa</th>
+                        <th>Időtartam</th>
+                        <th>Megjegyzés</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024.11.02</td>
+                        <td>Budapest, VIII. ker.</td>
+                        <td>Lakástűz</td>
+                        <td>3 óra</td>
+                        <td>3 embert mentettünk ki</td>
+                    </tr>
+                    <tr>
+                        <td>2023.07.19</td>
+                        <td>Szeged, belváros</td>
+                        <td>Raktártűz</td>
+                        <td>6 óra</td>
+                        <td>Robbanásveszély miatt kiemelt bevetés</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                   <td colspan="8"><a href="tuz-esetek.html">Tovább</a></td>
+                  </tr>
+                </tfoot>
+            </table>
+        </div>
+
+
+        <div class="section">
+            <h2>Oktatás</h2>
+            <ul>
+                <li><strong>Általános Iskola</strong> - Budapest (1991 - 1999)</li>
+                <li><strong>Középiskola</strong> - Nagy Mátyás Középiskola, Budapest (1999 - 2003)</li>
+                <li><strong>Nemzeti Katasztrófavédelmi Intézet</strong> - Hivatásos Tűzoltó Képzés (2004 - 2006)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Képzések és Tréningek</h2>
+            <ul>
+                <li><strong>Tűzoltási és mentési speciális tréning</strong> – Országos Katasztrófavédelmi Központ (2022)</li>
+                <li><strong>Magasépületek tűzvédelmi képzése</strong> – Nemzeti Tűzvédelmi Akadémia (2020)</li>
+                <li><strong>Elsősegélynyújtás és életmentő beavatkozások</strong> – Vöröskereszt tanfolyam (2018)</li>
+                <li><strong>Veszélyes anyagokkal kapcsolatos beavatkozások</strong> – Katasztrófavédelem (2016)</li>
+                <li><strong>Tűzvizsgálati és baleseti rekonstrukció tréning</strong> – Rendőrségi együttműködés (2014)</li>
+            </ul>
+
+            <div class="section">
+                <h2>Fizikai alkalmasság</h2>
+                <ul>
+                    <li>Kiváló erőnlét és állóképesség</li>
+                    <li>Rendszeres edzés: súlyzós edzés, futás, úszás</li>
+                    <li>Magas teherbírás, gyors reakcióképesség</li>
+                    <li>Teljesített tűzoltói fizikai alkalmassági vizsga</li>
+                    <li>Extrém körülményekhez való alkalmazkodás</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Pszichikai alkalmasság</h2>
+                <ul>
+                    <li>Krizishelyzetekben megőrzött hidegvér és fókusz</li>
+                    <li>Stresszkezelő tréningek rendszeres látogatása</li>
+                    <li>Pszichológiai alkalmassági vizsgálat: 2025. októberig érvényes</li>
+                </ul>
+            </div>
+            
+
+            <div class="section">
+                <h2>Egészségügyi adatok</h2>
+                <ul>
+                    <li><strong>Vércsoport:</strong>0+</li>
+                    <li><strong>Alkalmassági vizsgálat:</strong>2025. decemberig érvényes</li>
+                    <li><strong>Krónikus betegségek:</strong>Nincs</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Mentális betegség</h2>
+                <ul>
+                    <li>Nincs</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Digitális kompetenciák</h2>
+                <ul>
+                    <li>>MS Office (Word, Excel, PowerPoint) – Haladó szint</li>
+                    <li>Katasztrófavédelmi nyilvántartó rendszerek használata</li>
+                    <li>Online oktatási és kommunikációs platformok (Teams, Zoom)</li>
+                </ul>
+            </div>
+        
+        <div class="section">
+            <h2>Készségek</h2>
+            <ul>
+                <li>Tűzoltási és mentési technikák</li>
+                <li>Vészhelyzeti döntéshozatal</li>
+                <li>Fizikai állóképesség</li>
+                <li>Elsősegély és életmentés</li>
+                <li>Csapatmunka és kommunikáció</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Önkéntes tevékenységek</h2>
+            <ul>
+                <li>Iskolai tűzvédelmi bemutatók tartása</li>
+                <li>Ifjúsági tűzoltó egyesület mentorálása</li>
+                <li>Közösségi katasztrófa-gyakorlatok szervezése</li>
+            </ul>
+        </div>
+        
+
+
+        <div class="section">
+            <h2>Kiemelt bevetések</h2>
+            <ul>
+                <li><strong>2023. július 19. - Szeged, belváros</strong>– Raktártűz, robbanásveszély, 6 órás bevetés, sikeres mentés</li>
+                <li><strong>2024. november 2. - Budapest, VIII. ker.</strong>– Lakástűz, 3 ember kimenekítése, gyors reakcióval</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Kiemelt Eredmények</h2>
+            <ul>
+                <li><strong>Raktártűz – Szeged, 2023:</strong>Mentési művelet során sikerült 12 embert evakuálni robbanásveszélyes helyzetből, parancsnoki dicséretet kaptam.</li>
+                <li><strong>Mentés árvíz idején – Tisza, 2021:</strong>3 napos bevetés során több mint 40 lakost segítettünk biztonságba juttatni.</li>
+                <li><strong>TV-szereplés – „Tűzvonalban” riport, 2022:</strong>A munkámról készült riport az M1 csatornán került adásba.</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Különleges képzettségek</h2>
+            <p>Hőkaméra használata: <meter value="90" min="0" max="100" low="30" high="70" optimum="90"></meter>90%</p>
+            <p>Vízí mentés: <meter value="70" min="0" max="100" low="30" high="70" optimum="90"></meter>70%</p> 
+        </div>
+
+
+        <div class="section">
+            <h2>Referenciák</h2>
+            <ul>
+                <li><strong>Nagy Gábor</strong> – Tűzoltóparancsnok, Budapest Tűzoltóság<br>
+                    Tel: +36 20 456 7890 | Email: nagy.gabor@tuzoltosag.hu</li>
+            
+                    <li><strong>Szalai Anna</strong> – Oktató, Nemzeti Katasztrófavédelmi Intézet<br>
+                    Tel: +36 30 987 6543 | Email: szalai.anna@nki.hu</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Díjak és Elismerések</h2>
+            <ul>
+                <li><strong>Év Tűzoltója</strong> - Budapest Tűzoltóság (2020)</li>
+                <li><strong>Kiváló Szolgálati Érdemérem</strong> - Országos Katasztrófavédelmi Főigazgatóság (2018)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Karriercélok</h2>
+            <p>„Hosszú távon célom, hogy kiképzőként adhassam át tapasztalataimat a fiatal tűzoltóknak és hozzájáruljak a tűzoltóság szakmai fejlődéséhez.”</p>
+        </div>
+        
+        <div class="section">
+            <h2>Blog</h2>
+            <ul>
+                <li><a href="blog.html">Megtekintés</a></li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Digitális portfólió</h2>
+            <ul>
+                <li><a href="https://www.youtube.com/kovacs_peter_tuzoltok" target="_blank">Bemutatkozó videóm</a></li>
+                <li><a href="https://www.sajto.hu/kovacs_peter" target="_blank">Sajtómegjelenések</a></li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Hobbi</h2>
+            <ul>
+                <li>Konditermi edzés és futás</li>
+                <li>Búvárkodás és vízimentés</li>
+                <li>Közösségi rendezvények szervezése</li>
+                <li>Focizás</li>
+            </ul>
+        </div>
+
+        <div class="ection">
+            <h2>Érdeklődés</h2>
+            <ul>
+                <li>Sport</li>
+                <li>Utazás</li>
+                <li>Zene</li>
+                <li>Túrázás</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Nyelvtudás</h2>
+            <p>Német: <meter value="80" min="0" max="100" low="30" high="70" optimum="90"></meter> 80%</p>
+            <p>Angol: <meter value="50" min="0" max="100" low="30" high="70" optimum="90"></meter> 50%</p>
+            <p>Spanyol: <meter value="20" min="0" max="100" low="30" high="70" optimum="90"></meter> 20%</p>
+        </div>
+
+        <div class="section">
+            <h2>Tulajdonságok</h2>
+            <p>Bátorság: <meter value="50" min="0" max="100" low="30" high="70" optimum="90"></meter>50%</p> 
+            <p>Felelősségtudat: <meter value="70" min="0" max="100" low="30" low="70" optimum="90"></meter>70%</p>
+            <p>Kitartás: <meter value="60" min="0" max="100" low="30" high="70" optimum="90"></meter>60%</p>
+        </div>
+
+        <div class="section">
+            <h2>Gyengeségek</h2>
+            <ul>
+                <li>Időnként túlzottan a részletekre koncentrálok</li>
+                <li>Nehezen delegálok feladatokat – szeretem kézben tartani a dolgokat</li>
+                <li>Új helyzetekben eleinte visszafogott vagyok</li>
+                <li>Hajlamos vagyok túl sokat vállalni egyszerre</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>További elérhetőségek</h2>
+            <ul>
+                <li><strong>Twitter:</strong> kovacs_peter <a href="#"></a><img src="img/twitter (1).png" alt="Twitter Logo"></li>
+                <li><strong>Facebook:</strong>Kovács Péter <a href="#"></a><img src="img/facebook (1).png" alt="Facebook Logo"></li>
+                <li><strong>Messenger:</strong>Kovács Péter <a href="#"></a><img src="img/messenger (1).png" alt="Messenger Logo"></li>
+                <li><strong>Discord:</strong>kovacspeter#1234 <a href="#"></a><img src="img/discord.png" alt="Discord Logo"></li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Személyes mottó</h2>
+            <p>„A bátorság nem a félelem hiánya, hanem a döntés, hogy valami fontosabb annál.”</p>
+        </div>
+        
+
+        <div class="section">
+            <h2>Motiváció</h2>
+            <p>Minden egyes riasztás egy új kihívás. Évek teltek el, mióta először felvettem ezt az egyenruhát, de a tűz hője, a füst szaga, és az emberek rémült tekintete soha nem változik. Tudom, hogy amikor megszólal a sziréna, valaki bajban van, és rajtam, rajtunk múlik, hogy megérkezünk-e időben, hogy segíteni tudunk-e.
+
+                A motivációm nem csupán a szolgálat, hanem az, hogy a legnehezebb pillanatokban is helytálljak. A tudat, hogy egy család újra együtt lehet, mert mi ott voltunk. Hogy egy gyermek visszatérhet a szüleihez, mert kihúztuk a füstből. Hogy a kollégáim számíthatnak rám, ahogy én is rájuk.
+                
+                Ez a hivatás többről szól, mint a lángokkal való harc. A csapatról, a felelősségről, az önzetlenségről. Tudom, hogy a testem fárad, de a szívem még mindig ugyanazt a tűzet hordozza, mint az első napon. Mert a tűzoltó nem csupán egy szakma – ez egy életforma, egy elhivatottság. És amíg képes vagyok felvenni ezt az egyenruhát, addig ott leszek, hogy segítsek.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Megpályázott Állás</h2>
+        <li><a href="allas.html">megtekintés</a></li>
+    </div>
+
+    <div class="section">
+        <h2>Digitális aláírás</h2>
+        <p>Kelt: Budapest, 2025. április 25.</p>
+        <p>_________________________</p>
+        <p>Kovács Péter – saját kezű aláírás</p>
+    </div>
+
+  <footer>
+    <div class="footer-content">
+        <p>&copy; 2025 Kovács péter</p>
+        <div class="arrow"><a href="#header" title="Vissza a tetejére">↑</a></div>
+        <hr>
+    </div>
+  </footer>
+    
+</body>
+</html>

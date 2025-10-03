@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vacsora-menü</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(to right, #fefcea, #f1da36);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 40px;
+      background-color: #fff8e1;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      color: #5a3e1b;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+    }
+
+    .menu-item {
+      width: 280px;
+      background-color: #fff3cd;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 16px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-item img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #f0ad4e;
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    .menu-item:hover img {
+      opacity: 0.5;
+    }
+
+    .menu-item h2,
+    .menu-item p {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .menu-item:hover h2,
+    .menu-item:hover p {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .menu-item h2 {
+      margin: 16px 0 8px;
+      font-size: 20px;
+      color: #6c4218;
+    }
+
+    .menu-item p {
+      font-size: 0.95rem;
+      color: #333;
+      text-align: justify;
+    }
+    .pagination {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pagination a {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 12px;
+    text-decoration: none;
+    background-color: #ddd;
+    color: #333;
+    border-radius: 4px;
+}
+
+.pagination a.active {
+    background-color: darkred;
+    color: white;
+    font-weight: bold;
+}
+
+.pagination a:hover {
+    background-color: #bbb;
+}
+h1:hover{
+  opacity: 0.3;
+  border-bottom: 2px solid yellow;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Vacsora-Menü</h1>
+    <div class="menu">
+      <div class="menu-item">
+        <img src="img/melegszendvics.jpg" alt="Melegszendvics" />
+        <h2>Melegszendvics</h2>
+        <p>Pirított kenyér sajttal, sonkával és zöldségekkel – gyors és finom vacsora.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/csirkemell-saláta.jpg" alt="Csirkemell saláta" />
+        <h2>Grillezett Csirkemell Saláta</h2>
+        <p>Könnyű saláta friss zöldségekkel és fűszeres csirkemell csíkokkal.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/zöldséges-omlett.jpg" alt="Zöldséges omlett" />
+        <h2>Zöldséges Omlett</h2>
+        <p>Fehérjében gazdag tojásos fogás paprikával, hagymával és paradicsommal.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/püré-húsgolyok.jpg" alt="Püré és húsgolyók" />
+        <h2>Húsgolyók & Püré</h2>
+        <p>Sült húsgolyók krémes burgonyapürével és barnamártással – skandináv ihletésű vacsora.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/tonhalas-szendvics.jpg" alt="Tonhalas szendvics" />
+        <h2>Tonhalas Szendvics</h2>
+        <p>Könnyed szendvics tonhalkrémmel, uborkával és salátalevéllel.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="img/paradicsomleves.jpg" alt="Paradicsomleves" />
+        <h2>Paradicsomleves</h2>
+        <p>Házi paradicsomleves betűtésztával – egyszerű, meleg vacsora klasszikus.</p>
+      </div>
+      <div class="pagination">
+      <a href="ebed-menu.html"><</a>
+      <a href="reggeli-menü.html">1</a>
+      <a href="ebed-menu.html">2</a>
+      <a href="esti-menu.html" class="active">3</a>
+      <a href="#">></a>
+    </div>
+  </div>
+</body>
+</html>

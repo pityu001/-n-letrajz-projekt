@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Háztűzek-adatok</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        table{
+            border: 1px solid yellow;
+            width: 100%;
+            border-radius: 5px;
+            padding: 10px;
+            background-color: white;
+            text-align: right;
+            animation: fadeInUp 1s ease-out;
+        }
+        td{
+            color: blue;
+            border-radius: 10px;
+        }
+        .th{
+            text-align: center;
+        }
+        body::selection{
+            background-color: aqua;
+            color: #777;
+        }
+        .tf{
+            text-align: center;
+        }
+          body::selection {
+        background-color: aqua;
+        color: #777;
+      }
+        @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    </style>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th class="th" colspan="4">Háztűzek gyakorisága Magyarországon (2010-2023)</th>
+            </tr>
+            <tr>
+                <th>Év</th>
+                <th>Bejelentett háztüzek száma</th>
+                <th>Halálos áldozatok száma</th>
+                <th>Leggyakoribb ok</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2023</td>
+                <td>8.542</td>
+                <td>87</td>
+                <td>Hibás elektromos szerelés</td>
+            </tr>
+            <tr>
+                <td>2022</td>
+                <td>8.921</td>
+                <td>92</td>
+                <td>Hibás elektromos szerelés</td>
+            </tr>
+            <tr>
+                <td>2021</td>
+                <td>9.203</td>
+                <td>95</td>
+                <td>Dohányzás ágyban</td>
+            </tr>
+            <tr>
+                <td>2020</td>
+                <td>9.456</td>
+                <td>101</td>
+                <td>Hibás kémény</td>
+            </tr>
+            <tr>
+                <td>2019</td>
+                <td>9.782</td>
+                <td>112</td>
+                <td>Gyertya, nyílt láng</td>
+            </tr>
+            <tr>
+                <td>2018</td>
+                <td>10.124</td>
+                <td>118</td>
+                <td>Hibás elektromos szerelés</td>
+            </tr>
+            <tr>
+                <td>2017</td>
+                <td>10.567</td>
+                <td>125</td>
+                <td>Dohányzás ágyban</td>
+            </tr>
+            <tr>
+                <td>2016</td>
+                <td>10.982</td>
+                <td>132</td>
+                <td>Gyertya, nyílt láng</td>
+            </tr>
+            <tr>
+                <td>2015</td>
+                <td>11.345</td>
+                <td>141</td>
+                <td>Hibás elektromos szerelés</td>
+            </tr>
+            <tr>
+                <td>2014</td>
+                <td>11.876</td>
+                <td>153</td>
+                <td>Hibás kémény</td>
+            </tr>
+            <tr>
+                <td>2013</td>
+                <td>12.234</td>
+                <td>162</td>
+                <td>Dohányzás ágyban</td>
+            </tr>
+            <tr>
+                <td>2012</td>
+                <td>12.678</td>
+                <td>175</td>
+                <td>Gyertya, nyílt láng</td>
+            </tr>
+            <tr>
+                <td>2011</td>
+                <td>13.045</td>
+                <td>184</td>
+                <td>Hibás elektromos szerelés</td>
+            </tr>
+            <tr>
+                <td>2010</td>
+                <td>13.521</td>
+                <td>198</td>
+                <td>Hibás kémény</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <td class="tf" colspan="4">&copy; Minden jog fentartva</td>
+        </tfoot>
+    </table>
+</body>
+</html>

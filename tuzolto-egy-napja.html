@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tűzoltó Napi Rutin</title>
+    <style>
+    
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        box-sizing: border-box;
+        line-height: 1.6;
+        background: #f4f6fb;
+        color: #333;
+      }
+
+      .container {
+        animation: fadeInUp 1s ease-out;
+        background: #fff;
+        max-width: 900px;
+        padding: 30px 40px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        border-radius: 15px;
+        margin: 40px auto;
+        border: 1px solid #ddd;
+         animation: fadeInUp 1s ease-out;
+      }
+
+      h1 {
+        text-align: center;
+        font-weight: 600;
+        background-color: #7b5fcf;
+        padding: 15px;
+        margin: 0 0 10px 0;
+        color: #f1eaff;
+        border-radius: 10px;
+        transition: 0.3s;
+        font-size: 2.4rem;
+      }
+      h1:hover {
+        background-color: #5a3ea0;
+      }
+
+      .quote {
+        font-style: italic;
+        text-align: center;
+        color: #7b5fcf;
+        margin-bottom: 30px;
+        font-size: 1.1rem;
+      }
+
+      nav {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 20px 0 30px 0;
+      }
+
+      nav a {
+        padding: 10px 18px;
+        background-color: #7b5fcf;
+        color: white;
+        border-radius: 5px;
+        font-weight: 600;
+        text-decoration: none;
+        box-shadow: 0 2px 8px rgba(123, 95, 207, 0.4);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      }
+      nav a:hover {
+        background-color: #5a3ea0;
+        color: #e0d7f5;
+        box-shadow: 0 4px 12px rgba(90, 62, 160, 0.6);
+      }
+
+     
+      .section {
+        margin-bottom: 40px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #eee;
+      }
+
+      h2 {
+        text-align: center;
+        font-weight: 600;
+        background-color: #7b5fcf;
+        padding: 12px;
+        margin: 0 0 20px 0;
+        color: #f1eaff;
+        border-radius: 8px;
+        transition: background-color 0.3s ease;
+        font-size: 1.6rem;
+      }
+      h2:hover {
+        background-color: #5a3ea0;
+      }
+
+      ul {
+        padding-left: 25px;
+        list-style-type: disc;
+        color: #444;
+        line-height: 1.6;
+      }
+
+      li {
+        margin-bottom: 12px;
+        font-size: 1rem;
+        position: relative;
+      }
+      li::before {
+        content: "🕒";
+        position: absolute;
+        left: -25px;
+        color: #7b5fcf;
+        font-size: 0.9rem;
+      }
+
+      
+      li strong {
+        color: #7b5fcf;
+        font-weight: 700;
+        margin-right: 5px;
+      }
+
+     
+      .exercise li::before {
+        content: "💪";
+        color: #e07b39;
+      }
+      .meal li::before {
+        content: "🍽️";
+        color: #6aa84f;
+      }
+      .work li::before {
+        content: "🧑‍🚒";
+        color: #3d85c6;
+      }
+      .relax li::before {
+        content: "🧘‍♂️";
+        color: #a64ca6;
+      }
+
+      footer {
+        padding: 20px;
+        background-color: #7b5fcf;
+        margin-top: 40px;
+        border-radius: 0 0 15px 15px;
+        text-align: center;
+        color: #f1eaff;
+        font-size: 0.9rem;
+      }
+      footer:hover {
+        background-color: #5a3ea0;
+      }
+
+     
+
+      body::selection {
+        background-color: aqua;
+        color: #777;
+      }
+        @keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Napi Rutin</h1>
+      </div>
+      <div class="quote">
+        „A kitartás nem a végtelen futás, hanem a céltudatos lépések sorozata.” – Tűzoltók mottója
+      </div>
+
+      <nav>
+        <a href="reggeli-menu.html">Reggeli Menük</a>
+        <a href="ebed-menu.html">Ebéd Menük</a>
+        <a href="esti-menu.html">Esti Menük</a>
+      </nav>
+
+      <div class="section exercise">
+        <h2>Reggel</h2>
+        <ul>
+          <li><strong>5:00</strong> – Hideg zuhany és gyors ébresztés.</li>
+          <li><strong>5:15</strong> – Intenzív saját testsúlyos edzés (fekvőtámasz, plank, húzódzkodás).</li>
+          <li><strong>5:45</strong> – Rövid meditáció a mentális fókuszhoz.</li>
+          <li><strong>6:00</strong> – Tisztálkodás, egyenruha ellenőrzés, önfegyelem gyakorlása.</li>
+        </ul>
+      </div>
+
+      <div class="section meal">
+        <h2>Reggeli</h2>
+        <ul>
+          <li><strong>6:30</strong> – Fehérjedús reggeli (tojás, zabkása, zöldség, feketekávé).</li>
+          <li>Kerüli a cukrot, példát mutat az egészséges táplálkozásban.</li>
+          <li>Motiválja a kollégákat közös étkezések alkalmával.</li>
+        </ul>
+      </div>
+
+      <div class="section work">
+        <h2>Indulás Munkába</h2>
+        <ul>
+          <li><strong>7:00</strong> – Beérkezés az állomásra, járművek és eszközök ellenőrzése.</li>
+          <li><strong>7:30</strong> – Eligazítás vezetése, taktikai gyakorlatok koordinálása.</li>
+          <li><strong>7:45</strong> – Riasztás esetén azonnali indulás.</li>
+        </ul>
+      </div>
+
+      <div class="section work">
+        <h2>Dél előtt</h2>
+        <ul>
+          <li><strong>8:30</strong> – Fizikai tréning vagy állományi edzés felügyelete.</li>
+          <li><strong>10:00</strong> – Szimulált gyakorlatok (füstös tér, magasból mentés).</li>
+          <li><strong>11:30</strong> – Technikai oktatás, felszerelések karbantartása.</li>
+        </ul>
+      </div>
+
+      <div class="section meal">
+        <h2>Dél</h2>
+        <ul>
+          <li><strong>12:30</strong> – Rövid pihenő vagy adminisztrációs feladatok.</li>
+          <li><strong>13:00</strong> – Ebéd közösen (sovány hús, zöldség, rizs vagy tészta).</li>
+          <li><strong>13:45</strong> – Mentális regeneráció, taktikai elemzések.</li>
+        </ul>
+      </div>
+
+      <div class="section work">
+        <h2>Délután</h2>
+        <ul>
+          <li><strong>14:30</strong> – Csapatépítő gyakorlatok vagy tréning vezetése.</li>
+          <li><strong>16:00</strong> – Dokumentációk, felszerelés újraellenőrzés.</li>
+          <li><strong>17:00</strong> – Rövid adminisztráció, állomány értékelése.</li>
+        </ul>
+      </div>
+
+      <div class="section exercise">
+        <h2>Este</h2>
+        <ul>
+          <li><strong>18:00</strong> – Könnyed edzés: futás vagy mobilizációs gyakorlatok.</li>
+          <li><strong>19:00</strong> – Vacsora (hal, túró, saláta – könnyű, de fehérjedús).</li>
+          <li><strong>20:00</strong> – Olvasás, önfejlesztés, szakmai videók elemzése.</li>
+        </ul>
+      </div>
+
+      <div class="section relax">
+        <h2>Vacsora és Lefekvés</h2>
+        <ul>
+          <li><strong>21:00</strong> – Rövid készültségi ellenőrzés, másnapi terv áttekintése.</li>
+          <li><strong>22:00</strong> – Alvás, de készenlét riasztás esetére fenntartva.</li>
+        </ul>
+      </div>
+
+      <footer>
+        <div class="txt"><p>&copy; 2025 Napi-Rutin</p></div>
+      </footer>
+    </div>
+  </body>
+</html>

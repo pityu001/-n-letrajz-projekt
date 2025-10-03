@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <title>Tűzek-típua</title>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<style>
+		
+  body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: red;
+  }
+  a{
+    color: white;
+    border-left: 2px solid darkred;
+    border-right: 2px solid darkred;
+    text-decoration: none;
+  }
+  #box{
+    margin: 30px;
+    animation: fadeInUp 1s ease-out;
+  }
+.underline{
+    border-bottom: 2px solid whitesmoke;
+    min-width: 200px;
+    min-height: 10px;
+}
+h2{
+    min-height: 5px;
+    font-weight: bold;
+    padding: 5px;
+    margin: 0 5px;
+    background: whitesmoke;
+    border: 1px solid black;
+    font-weight: 700;
+    font-style: oblique;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    margin-top: 10px;
+}
+img{
+    height: 70px;
+    border: 2px solid darkred;
+}
+.container2 img{
+    float: left;
+}
+.nav{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+h1{
+    text-align: center;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-style: italic;
+    color: black;
+}
+#foot{
+    padding: 5px;
+    margin: 5px 20px;
+    background-color: gainsboro;
+}
+.white{
+    color: white;
+}
+#foot-text{
+    color: yellow;
+    font-weight: 500;
+    font-style: oblique;
+}
+p{
+    text-align: justify;
+}
+.container3{
+    margin-right: 10px;
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+  body::selection{
+ background-color: aqua;
+ color: #777;
+  }
+  a:hover{
+    color: blue;
+  }
+  img:hover{
+    opacity: 0.5;
+    border-color: blue;
+    transition: 0.3s;
+    
+  }
+  h2:hover{
+    opacity: 0.5;
+    transition: 0.3s;
+  }
+  
+	</style>
+</head>
+
+<body>
+	<div id="box">
+	<h1>Milyen tűz típusok vannak?</h1>
+    <div class="underline"></div>
+	
+	<p>A tűz típusa nagyban meghatározza, milyen módszerekkel és eszközökkel lehet biztonságosan eloltani. A tűzoltók számára létfontosságú, hogy gyorsan felismerjék a különbségeket, mivel a helytelen beavatkozás súlyos következményekkel járhat. A tüzeket jellemzően a keletkezésükhöz felhasznált anyag alapján kategorizáljuk, így például külön kezeljük a szilárd, folyékony, gáznemű vagy éppen elektromos eredetű tüzeket is. A megfelelő besorolás életet menthet.</p>
+
+	<nav class="nav"> 
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zoszt%C3%A1ly" target="_blank">Tűzosztályok</a>
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zolt%C3%B3_k%C3%A9sz%C3%BCl%C3%A9k" target="_blank">Tűzoltó készülékek</a>
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zolt%C3%B3k" target="_blank">Tűzoltók</a>
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zv%C3%A9delem" target="_blank">Tűzvédelem</a>
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zolt%C3%A1s" target="_blank">Tűzoltás</a>
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zriad%C3%B3" target="_blank">Tűzriadó</a>
+	    <a href="https://hu.wikipedia.org/wiki/CO2" target="_blank">Szén-dioxid oltás</a>
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zmegel%C5%91z%C3%A9s" target="_blank">Tűzmegelőzés</a>
+	    <a href="https://hu.wikipedia.org/wiki/T%C5%B1zolt%C3%B3aut%C3%B3" target="_blank">Tűzoltóautó</a>
+	</nav>
+	<div class="container">
+	<section>
+		
+    	<h2>A szilárd anyagok tüze (A-típus)</h2>
+		<div class="container2">
+            <div class="container3">
+    	<img src="img/a-tipusú-tűz.jpg" alt="A-típusú-tűz" title="a-tipusú-tűz">
+		<p>A szilárd éghető anyagok, mint a fa, papír vagy textil égése tartozik ide. Ezek a tüzek parázslanak, lánggal égnek, és hőhatásra terjednek. A víz az egyik leghatékonyabb oltóanyag ebben az esetben. Fontos azonban, hogy a tűz terjedési irányát figyelembe véve kezdjük meg az oltást, mindig a tűz aljára irányítva a vízsugarat.</p></div>
+	</div>
+		
+        <h2>A folyékony anyagok tüze (B-típus)</h2>
+		<div class="container2">
+            <div class="container3">
+    	<img  src="img/b-típusú-tűz.jpg" alt="B-típusú-tűz" title="B-típusú-tűz">    
+		<p>A folyékony éghető anyagok – például benzin, alkohol vagy festék – gyorsan terjednek, és erős lánggal égnek. Ezeket a tüzeket semmiképp sem szabad vízzel oltani, mert az szétteríti az anyagot. Ehelyett habbal vagy porral történő oltás ajánlott, amely elzárja az oxigént és csökkenti a hőmérsékletet.</p></div>
+	</div>
+	</section>
+
+	<section>
+        <h2>A gáznemű anyagok tüze (C-típus)</h2>
+		<div class="container2">
+        <img src="img/c-típusú-tűz.jpg" alt="C-típusú-tűz" title="c-típusú-tűz">      
+		<p>Éghető gázok, mint például propán, bután vagy földgáz esetében a legnagyobb veszély a robbanás. Az ilyen tüzeknél első lépésként a gázforrás elzárása szükséges, majd porral való oltás következik. A levegő oxigénjének elvonása kulcsfontosságú, ezért jól szellőző helyen is veszélyesek lehetnek.</p>
+	</div>
+
+        <h2>Az éghető fémek tüze (D-típus)</h2>
+		<div class="container2">
+        <img src="img/d-tpusú-tűz.jpg" alt="D-típusú-tűz" title="D-típusú-tűz">
+		<p>Olyan ritka, de rendkívül veszélyes tűzesetek tartoznak ide, amelyek során például magnézium vagy alumínium gyullad meg. Ezek víz hatására hevesen reagálhatnak, robbanást okozva. Ilyen esetekben csak speciális D-osztályú porral szabad oltani. Ezek a tüzek gyakran ipari környezetben fordulnak elő.</p>
+	</div>
+
+        <h2>Az elektromos tüzek (E-típus)</h2>
+		<div class="container2">
+        <img src="img/e-típusú-tűz.jpg" alt="E-típusú-tűz" title="E-típusú-tűz">
+		<p>Bármely elektromos eszközből kiinduló tűz, mint például egy túlmelegedett kábel vagy zárlatos kapcsoló, komoly veszélyt jelent. Először áramtalanítani kell a rendszert, majd CO₂ vagy porral történő oltás javasolt. Soha ne alkalmazzunk vizet, amíg az áram alatt van a berendezés!</p>
+		</div>
+    </section>
+</div>
+</div>
+	
+    <footer id="foot">
+    	<p class="white">Felhasznált források:</p>
+		<!-- http://www.haziallat.hu/kutya/kutyafajtak/oshonos-kutyaink-kuvasz-komondor-magyar-vizsla-puli-pumi-mudi-magyar-agar-erdelyi-kopo/2235/ ez jelenjen meg új oldalon a következő szövegre kattintva -->
+		<div id="foot-text">Milyen tűz típusok vannak?</div>
+    </footer>
+	
+</body>
+</html>
